@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pkgforge"
+version = "0.1.0"
+description = "A package manager with dependency resolution and lockfiles."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Ciberespai Team", email = "noahv10fox@gmail.com" }]
+
+[project.scripts]
+pkgforge = "pkgforge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
